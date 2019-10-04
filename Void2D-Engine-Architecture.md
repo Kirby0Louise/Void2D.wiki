@@ -1,0 +1,1 @@
+Void2D uses a slightly different engine architecture than most conventional game engines.
