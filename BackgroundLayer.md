@@ -1,0 +1,3 @@
+A `BackgroundLayer` is one of the two types of images Void2D can draw. Background layers are intended to be used for backgrounds as well as static objects in the game world, particularly ones that scroll with the entirely of the screen (for example, if you were creating a Mario clone, question blocks would be well suited to be rendered on the background layers).
+
+All backgrounds are composed of tiles from TVRAM.  The tile makeup of a background layer can be changed at any time, allowing for smooth animation.  The key difference between background layers and sprites is that background layers can be set to wrap infinitely (meaning that if they do not cover the entire screen, they will be tiled to fill the whole screen).
