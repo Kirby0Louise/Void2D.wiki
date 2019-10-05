@@ -1,0 +1,3 @@
+A Sprite is one of the two types of images Void2D can draw.  Sprites are intended to be used for dynamic objects in the game world, such as the player, enemies, bullets, power ups, etc...
+
+All sprites are composed of tiles from TVRAM.  The tile makeup of a sprite can be changed at any time, allowing for smooth animation.
