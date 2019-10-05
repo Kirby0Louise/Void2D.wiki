@@ -10,4 +10,8 @@ Void2D does this by simulating an imaginary game console known as a "Void Machin
 
 ### CPU
 
+The CPU runs all of your code for your game.  It is not simulated and does not have it's own instruction architecture, rather it takes on the architecture of the system it is compiled for.
+
 ### GPU
+
+The GPU is responsible for drawing all graphics (with one exception) and pushing the framebuffer out to the display.  The simulated GPU consists of two different sub-processors, GPU-S and GPU-B and a microcontroller.  
