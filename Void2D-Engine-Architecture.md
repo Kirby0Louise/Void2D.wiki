@@ -18,4 +18,4 @@ The GPU is responsible for drawing all graphics (with one exception) and pushing
 
 ### Memory
 
-The Void Machine's memory has a unique layout to it.  It consists of several different parts, each with a specific purpose.  Void2D simulates this memory using objects. See the MEMORY PAGE LINK HERE for more details.
+The Void Machine's memory has a unique layout to it.  It consists of several different parts, each with a specific purpose.  Void2D simulates this memory using objects. See the [Memory page](https://github.com/Kirby0Louise/Void2D/wiki/Memory) for more details.
