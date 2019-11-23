@@ -12,20 +12,28 @@ It is strongly recommended that developers have at least a basic understanding o
 
 Download [TranslationMagic](https://github.com/Kirby0Louise/TranslationMagic), open it and create a new shader.  From there you can use the reference guide below to code your desired shader.  When you are finished, save your work and then compile it.  Move the compiled .v2s file to where you want it.
 
-# FrameFX Registers
+# FrameFX Registers v1.0
 
 #### Address Registers - A0, A1, A2, A3, A4, A5, A6, A7
 #### Data Registers - D0, D1, D2, D3. D4, D5. D6, D7
 
-# FrameFX Opcode Table
+# FrameFX Opcode Table v1.0
 
 Mnemonic | Hex | Length | Syntax | Details
 --- | --- | --- | --- | ---
-ADD | $01 | 5 | ADD address, register | Adds the value at the address specified to the target register
-ADDI | $02 | 5 | ADD value, register | Adds the value specified to the target register
-SUB | $03 | 5 | SUB address, register | Subtracts the value at the address specified from the target register
-SUBI | $04 | 5 | SUB value, register | Subtracts the value specified from the target register
-MUL | $05 | 5 | MUL address, register | Multiplies the value at the address specified to the target register
-MULI | $06 | 5 | MUL value, register | Multiplies the value specified to the target register
-DIV | $07 | 5 | DIV address, register | Divides the register specified by the value at the address specified
-DIVI | $08 | 5 | DIV value, register | Divides the register specified by the value specified
+ADD | $01 | 6 | ADD address, register | Adds the value at the address specified to the target register
+ADDI | $02 | 6 | ADD value, register | Adds the value specified to the target register
+SUB | $03 | 6 | SUB address, register | Subtracts the value at the address specified from the target register
+SUBI | $04 | 6 | SUB value, register | Subtracts the value specified from the target register
+MUL | $05 | 6 | MUL address, register | Multiplies the value at the address specified to the target register
+MULI | $06 | 6 | MUL value, register | Multiplies the value specified to the target register
+DIV | $07 | 6 | DIV address, register | Divides the register specified by the value at the address specified
+DIVI | $08 | 6 | DIV value, register | Divides the register specified by the value specified
+AND | $09 | 6 | AND address, register | Logical ANDs the value at the address specified to the target register
+ANDI | $0A | 6 | AND value, register | Logical ANDs the value specified to the target register
+NOT | $0B | 5 | NOT address | Inverts the contents of the specified address
+NOTR | $0C | 2 | NOTR register | Inverts the contents of the specified register
+OR | $0D | 6 | OR address, register | Logical ORs the value at the address specified to the target register
+ORI | $0E | 6 | OR value, register | Logical ORs the value specified to the target register
+XOR | $0F | 6 | XOR address, register | Logical XORs the value at the address specified to the target register
+XORI | $10 | 6 | XORI value, register | Logical XORs the value specified to the target register
