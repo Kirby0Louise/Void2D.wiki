@@ -22,18 +22,25 @@ Download [TranslationMagic](https://github.com/Kirby0Louise/TranslationMagic), o
 Mnemonic | Hex | Length | Syntax | Details
 --- | --- | --- | --- | ---
 ADD | $01 | 6 | ADD address, register | Adds the value at the address specified to the target register
-ADDI | $02 | 6 | ADD value, register | Adds the value specified to the target register
-SUB | $03 | 6 | SUB address, register | Subtracts the value at the address specified from the target register
-SUBI | $04 | 6 | SUB value, register | Subtracts the value specified from the target register
-MUL | $05 | 6 | MUL address, register | Multiplies the value at the address specified to the target register
-MULI | $06 | 6 | MUL value, register | Multiplies the value specified to the target register
-DIV | $07 | 6 | DIV address, register | Divides the register specified by the value at the address specified
-DIVI | $08 | 6 | DIV value, register | Divides the register specified by the value specified
-AND | $09 | 6 | AND address, register | Logical ANDs the value at the address specified to the target register
-ANDI | $0A | 6 | AND value, register | Logical ANDs the value specified to the target register
-NOT | $0B | 5 | NOT address | Inverts the contents of the specified address
-NOTR | $0C | 2 | NOTR register | Inverts the contents of the specified register
-OR | $0D | 6 | OR address, register | Logical ORs the value at the address specified to the target register
-ORI | $0E | 6 | OR value, register | Logical ORs the value specified to the target register
-XOR | $0F | 6 | XOR address, register | Logical XORs the value at the address specified to the target register
-XORI | $10 | 6 | XORI value, register | Logical XORs the value specified to the target register
+ADDI | $02 | 6 | ADDI value, register | Adds the value specified to the target register
+ADDR | $03 | 3 | ADDR register, register | Adds the register specified to the target register
+SUB | $04 | 6 | SUB address, register | Subtracts the value at the address specified from the target register
+SUBI | $05 | 6 | SUBI value, register | Subtracts the value specified from the target register
+SUBI | $06 | 3 | SUBR register, register | Subtracts the register specified from the target register
+MUL | $07 | 6 | MUL address, register | Multiplies the value at the address specified to the target register
+MULI | $08 | 6 | MULI value, register | Multiplies the value specified to the target register
+MULR | $09 | 3 | MULR register, register | Multiplies the register specified to the target register
+DIV | $0A | 6 | DIV address, register | Divides the register specified by the value at the address specified
+DIVI | $0B | 6 | DIVI value, register | Divides the register specified by the value specified
+DIVR | $0C | 3 | DIVR value, register | Divides the register specified by the register specified
+AND | $0D | 6 | AND address, register | Logical ANDs the value at the address specified to the target register
+ANDI | $0E | 6 | ANDI value, register | Logical ANDs the value specified to the target register
+ANDR | $0F | 3 | ANDR register, register | Logical ANDs the register specified to the target register
+NOT | $10 | 5 | NOT address | Inverts the contents of the specified address
+NOTR | $11 | 2 | NOTR register | Inverts the contents of the specified register
+OR | $12 | 6 | OR address, register | Logical ORs the value at the address specified to the target register
+ORI | $13 | 6 | ORI value, register | Logical ORs the value specified to the target register
+ORR | $14 | 3 | ORR register, register | Logical ORs the register specified to the target register
+XOR | $15 | 6 | XOR address, register | Logical XORs the value at the address specified to the target register
+XORI | $16 | 6 | XORI value, register | Logical XORs the value specified to the target register
+XORR | $17 | 3 | XORR register, register | Logical XORs the register specified to the target register
