@@ -19,7 +19,7 @@ ADDI | $02 | 6 | ADDI value, register | Adds the value specified to the target r
 ADDR | $03 | 3 | ADDR register, register | Adds the register specified to the target register
 SUB | $04 | 6 | SUB address, register | Subtracts the value at the address specified from the target register
 SUBI | $05 | 6 | SUBI value, register | Subtracts the value specified from the target register
-SUBI | $06 | 3 | SUBR register, register | Subtracts the register specified from the target register
+SUBR | $06 | 3 | SUBR register, register | Subtracts the register specified from the target register
 MUL | $07 | 6 | MUL address, register | Multiplies the value at the address specified to the target register
 MULI | $08 | 6 | MULI value, register | Multiplies the value specified to the target register
 MULR | $09 | 3 | MULR register, register | Multiplies the register specified to the target register
