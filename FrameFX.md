@@ -12,7 +12,7 @@ It is strongly recommended that developers have at least a basic understanding o
 
 Download [TranslationMagic](https://github.com/Kirby0Louise/TranslationMagic), open it and create a new shader.  From there you can use the reference guide below to code your desired shader.  When you are finished, save your work and then compile it.  Move the compiled .v2s file to where you want it.
 
-# FrameFX Registers v1.0
+# FrameFX Registers, Flags and Misc v1.0
 
 #### Address Registers - A0, A1, A2, A3, A4, A5, A6, A7
 #### Data Registers - D0, D1, D2, D3. D4, D5. D6, D7
@@ -44,3 +44,14 @@ ORR | $14 | 3 | ORR register, register | Logical ORs the register specified to t
 XOR | $15 | 6 | XOR address, register | Logical XORs the value at the address specified to the target register
 XORI | $16 | 6 | XORI value, register | Logical XORs the value specified to the target register
 XORR | $17 | 3 | XORR register, register | Logical XORs the register specified to the target register
+MOV | $18 | 6 | MOV address, register | Copies the value at the address specified to the target register
+MOVI | $19 | 6 | MOVI value, register | Copies the value specified to the target register
+MOVR | $1A | 3 | MOVR register, register | Copies the register specified to the target register
+LSL | $1B | 6 | LSL address, amount | Logically shifts left the value at the address specified by the amount specified places
+LSLR | $1C | 3 | LSL register, amount | Logically shifts left the register specified by the amount specified places
+LSR | $1D | 6 | LSR address, amount | Logically shifts right the value at the address specified by the amount specified places
+LSRR | $1E | 3 | LSRR register, amount | Logically shifts right the register specified by the amount specified places
+ROL | $1F | 6 | ROL address, amount | Rotates left the value at the specified address by the amount specified places
+ROLR | $20 | 3 | ROLR register, amount | Rotates left the register specified by the amount specified places
+ROR | $21 | 6 | ROR address, amount | Rotates right the value at the specified address by the amount specified places
+RORR | $22 | 3 | RORR register, amount | Rotates right the register specified by the amount specified places
