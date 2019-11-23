@@ -16,8 +16,14 @@ Download [TranslationMagic](https://github.com/Kirby0Louise/TranslationMagic), o
 
 #### Address Registers - A0, A1, A2, A3, A4, A5, A6, A7
 #### Data Registers - D0, D1, D2, D3. D4, D5. D6, D7
+#### Flags - N/A, N/A, N/A, N/A, Zero (Z), Negative (N), Carry (C), Overflow (V); Program Counter (PC)
+#### Address Space Layout
+* 0x0000000 - 0x07FFFFF:  Work RAM
+* 0x0800000 - 0x0FFFFFF:  Program RAM (your compiled shader gets loaded here)
 
 # FrameFX Opcode Table v1.0
+
+### Math
 
 Mnemonic | Hex | Length | Syntax | Details
 --- | --- | --- | --- | ---
@@ -33,6 +39,11 @@ MULR | $09 | 3 | MULR register, register | Multiplies the register specified to 
 DIV | $0A | 6 | DIV address, register | Divides the register specified by the value at the address specified
 DIVI | $0B | 6 | DIVI value, register | Divides the register specified by the value specified
 DIVR | $0C | 3 | DIVR value, register | Divides the register specified by the register specified
+
+### Bit Manipulation
+
+Mnemonic | Hex | Length | Syntax | Details
+--- | --- | --- | --- | ---
 AND | $0D | 6 | AND address, register | Logical ANDs the value at the address specified to the target register
 ANDI | $0E | 6 | ANDI value, register | Logical ANDs the value specified to the target register
 ANDR | $0F | 3 | ANDR register, register | Logical ANDs the register specified to the target register
@@ -55,3 +66,20 @@ ROL | $1F | 6 | ROL address, amount | Rotates left the value at the specified ad
 ROLR | $20 | 3 | ROLR register, amount | Rotates left the register specified by the amount specified places
 ROR | $21 | 6 | ROR address, amount | Rotates right the value at the specified address by the amount specified places
 RORR | $22 | 3 | RORR register, amount | Rotates right the register specified by the amount specified places
+
+### Branching and Program Flow Control
+
+Mnemonic | Hex | Length | Syntax | Details
+--- | --- | --- | --- | ---
+JMP | $23 | 5 | JMP address | Unconditional jump by signed offset at the address specified
+JMPI | $24 | 5 | JMPI offset | Unconditional jump by signed offset
+JSR | $25 | 5 | JSR address | Unconditional subroutine jump by signed offset at the address specified
+JSRI | $26 | 5 | JSRI offset | Unconditional subroutine jump by signed offset
+BRAZ | $27 | 5 | BRAZ address | Branch to subroutine at PC + signed offset at the address specified if Zero flag is set
+BRAZI | $28 | 5 | BRAZI offset | Branch to subroutine at PC + signed offset specified if Zero flag is set
+BRAN | $29 | 5 | BRAN address | Branch to subroutine at PC + signed offset at the address specified if Negative flag is set
+BRANI | $2A | 5 | BRANI offset | Branch to subroutine at PC + signed offset specified if Negative flag is set
+BRAC | $2B | 5 | BRAC address | Branch to subroutine at PC + signed offset at the address specified if Carry flag is set
+BRACI | $2C | 5 | BRACI offset | Branch to subroutine at PC + signed offset specified if Carry flag is set
+BRAV | $2D | 5 | BRAV address | Branch to subroutine at PC + signed offset at the address specified if Overflow flag is set
+BRAVI | $2E | 5 | BRAVI offset | Branch to subroutine at PC + signed offset specified if Overflow flag is set
