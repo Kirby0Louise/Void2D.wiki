@@ -8,4 +8,6 @@ To use FrameFX in your game, you will need to load its compiled FrameFX shader (
 
 # Writing FrameFX Shaders
 
-It is strongly recommended that developers have at least a basic understanding of assembly language programming before  they attempt to write FrameFX shaders.
+It is strongly recommended that developers have at least a basic understanding of assembly language programming before  they attempt to write FrameFX shaders.  For those without the knowledge, the SNES and Genesis are great places to start.
+
+Download TranslationMagic, open it and create a new shader.  From there you can use the reference guide below to code your desired shader.  When you are finished, save your work and then compile it.  Move the compiled .v2s file to where you want it.
