@@ -80,19 +80,27 @@ BRAV | $30 | 5 | BRAV address | Branch to subroutine at PC + signed offset at th
 BRAVI | $31 | 5 | BRAVI offset | Branch to subroutine at PC + signed offset specified if Overflow flag is set
 RTS | $32 | 1 | RTS | Returns from the current subroutine
 
+### Comparison
+
+Mnemonic | Hex | Length | Syntax | Details
+--- | --- | --- | --- | ---
+CMP | $33 | 6 | CMP address, register | Compares the value at the specified address with the specified register by subtracting the two and setting the proper flags.  The result is NOT saved to the target register
+CMPI | $34 | 6 | CMP value, register | Compares the value specified with the specified register by subtracting the two and setting the proper flags.  The result is NOT saved to the target register
+CMPR | $35 | 3 | CMP register, register | Compares the register specified with the specified register by subtracting the two and setting the proper flags.  The result is NOT saved to the target register
+
 ### Reading and Writing to Frame Buffer
 
 Mnemonic | Hex | Length | Syntax | Details
 --- | --- | --- | --- | ---
-GETPIX | $33 | 6 | GETPIX address, register | Gets the RGBA value of a pixel from the frame buffer using coordinates at the address specified and stores it in the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
-GETPIXI | $34 | 6 | GETPIXI value, register | Gets the RGBA value of a pixel from the frame buffer using coordinates specified and stores it in the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
-GETPIXR | $35 | 3 | GETPIXR register, register | Gets the RGBA value of a pixel from the frame buffer register specified and stores it in the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIX | $36 | 9 | SETPIX address, address | Sets the RGBA value of a pixel to the frame buffer using coordinates at the address specified using the data at address specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXI | $37 | 9 | SETPIXI address, value | Sets the RGBA value of a pixel to the frame buffer using coordinates at the address specified using the data specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXR | $38 | 6 | SETPIXR address, register | Sets the RGBA value of a pixel to the frame buffer using coordinates at the address specified using the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXIA | $39 | 9 | SETPIXIA value, address | Sets the RGBA value of a pixel to the frame buffer using coordinates specified using the data at address specified.  The first two bytes of the data specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXII | $3A | 9 | SETPIXII value, value | Sets the RGBA value of a pixel to the frame buffer using coordinates specified using the data specified.  The first two bytes of the data specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXIR | $3B | 6 | SETPIXIR value, register | Sets the RGBA value of a pixel to the frame buffer using coordinates specified using the register specified.  The first two bytes of the data specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXRA | $3C | 6 | SETPIXRA register, address | Sets the RGBA value of a pixel to the frame buffer using the register specified and the data at the address specified.  The first two bytes of the register specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXRI | $3D | 6 | SETPIXRI register, value | Sets the RGBA value of a pixel to the frame buffer using the register specified and the data specified.  The first two bytes of the register specify the X coordinate, the second two bytes specify the Y coordinate
-SETPIXRR | $3E | 3 | SETPIXRR register, register | Sets the RGBA value of a pixel to the frame buffer using the register specified and register specified.  The first two bytes of the register specify the X coordinate, the second two bytes specify the Y coordinate
+GETPIX | $36 | 6 | GETPIX address, register | Gets the RGBA value of a pixel from the frame buffer using coordinates at the address specified and stores it in the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
+GETPIXI | $37 | 6 | GETPIXI value, register | Gets the RGBA value of a pixel from the frame buffer using coordinates specified and stores it in the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
+GETPIXR | $38 | 3 | GETPIXR register, register | Gets the RGBA value of a pixel from the frame buffer register specified and stores it in the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIX | $39 | 9 | SETPIX address, address | Sets the RGBA value of a pixel to the frame buffer using coordinates at the address specified using the data at address specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXI | $3A | 9 | SETPIXI address, value | Sets the RGBA value of a pixel to the frame buffer using coordinates at the address specified using the data specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXR | $3B | 6 | SETPIXR address, register | Sets the RGBA value of a pixel to the frame buffer using coordinates at the address specified using the register specified.  The first two bytes of the address specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXIA | $3C | 9 | SETPIXIA value, address | Sets the RGBA value of a pixel to the frame buffer using coordinates specified using the data at address specified.  The first two bytes of the data specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXII | $3D | 9 | SETPIXII value, value | Sets the RGBA value of a pixel to the frame buffer using coordinates specified using the data specified.  The first two bytes of the data specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXIR | $3E | 6 | SETPIXIR value, register | Sets the RGBA value of a pixel to the frame buffer using coordinates specified using the register specified.  The first two bytes of the data specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXRA | $3F | 6 | SETPIXRA register, address | Sets the RGBA value of a pixel to the frame buffer using the register specified and the data at the address specified.  The first two bytes of the register specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXRI | $40 | 6 | SETPIXRI register, value | Sets the RGBA value of a pixel to the frame buffer using the register specified and the data specified.  The first two bytes of the register specify the X coordinate, the second two bytes specify the Y coordinate
+SETPIXRR | $41 | 3 | SETPIXRR register, register | Sets the RGBA value of a pixel to the frame buffer using the register specified and register specified.  The first two bytes of the register specify the X coordinate, the second two bytes specify the Y coordinate
