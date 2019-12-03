@@ -11,6 +11,8 @@ Field Name | Data Type | Details
 --- | --- | ---
 `tileAttribs` | uint8_t[][] | Unsigned 8-bit integer array used to hold attributes of each tile.  Currently only bits 0 and 1 are used for horizontal reflection and vertical reflection respectively
 `tileLayout` | uint32_t[][] | Unsigned 32-bit integer array used to determine what tiles make up the Nametable
+`xSize` | uint32_t | Unsigned 32-bit integer representing the width in tiles of the Nametable
+`ySize` | uint32_t | Unsigned 32-bit integer representing the height in tiles of the Nametable
 
 
 ## Methods
