@@ -13,8 +13,11 @@ After thinking long on how to address this issue, I created the "Explicit Single
 
 # How E1T Works
 
-When Void2D goes to run the game logic loop, it will schedule each object sequentially to the thread management class (`Ostwind`).  By default, object logic updates will be evenly distributed among all available cores and their threads of the system.  Logic updates will be free to run as fast as they want without any regard to synchronization.  These threads will also be free to update the GPU pipeline as they please (however it is STRONGLY recommended that you use the built in GPU pipeline updater methods even if you are using Void2D Low Level as these methods ensure that the pipeline remains in correct render order).
+The master object list in Void2D acts as a FIFO (First In, First Out) queue and is managed by the `Ostwind` class.  CPU threads run in parallel to freely grab objects from the queue and process them in parallel.  After logic processing on all objects is complete, the threads will transition to being used to do multi-threaded rendering with the GPU.
+
 
 This all changes when you invoke E1T.  By marking an object as E1T, you cause Void2D to do two things -
-* Wait to schedule the E1T marked object until all currently executing object logic updates have finished
-* Wait to schedule object updates for objects after the E1T marked object until said object has completed its logic update
+* Wait to do logic updates for the E1T marked object until all currently executing object logic updates have finished
+* Cause all other threads to wait on any further object logic updates for objects after the E1T marked object until the E1T marked object has completed its logic processing
+
+This means that effectively Void2D has no main thread outside of the thread that "kickstarts" the logic/graphics update subs
