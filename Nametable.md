@@ -19,6 +19,6 @@ Field Name | Data Type | Details
 Method Name | Return Type | Arguments | Details
 --- | --- | --- | ---
 `getAttribs` | uint8_t | uint_32t _index_ | Returns the attributes of a specified tile in the Nametable
-`getTile` | uint_32t[8][8] | uint_32t _index_ | Returns the RGBA value of a specified tile in the Nametable
+`getTileIndex` | uint_32t | uint_32t _index_ | Returns the value representing a pointer into the Tilemap of a specified tile in the Nametable
 `setAttribs` | void | uint_32t _index_, uint8_t _attribs_ | Sets the attributes of a specified tile in the Nametable
 `setTileIndex` | void | uint_32t _index_, uint_32t _indexTM_ | Sets the Tilemap index of a specified entry in the Nametable
