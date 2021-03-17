@@ -16,6 +16,8 @@ Method Name | Return Type | Arguments | Details
 `getMode7cfg` | Mode7cfg | No arguments | Returns the Mode7cfg structure for the background
 `getNametable` | Nametable | No arguments | Returns the Nametable structure for the background
 `getPriority` | int64_t | No arguments | Returns the current value of the backgrounds's priority
-`isVisible` | bool | No arguments | Returns whether or no the background is visible
+`isVisible` | bool | No arguments | Returns whether or not the background is visible
+`setMode7cfg` | void | Mode7cfg _newM7_ | Sets the backgrounds's Mode7cfg
+`setNametable` | void | Nametable _newNT_ | Sets the background's Nametable
 `setPriority` | void | int64_t _newPriority_ | Sets the backgrounds's priority value
 `setVisible` | void | bool _newVisible_ | Sets the backgrounds's visibility
