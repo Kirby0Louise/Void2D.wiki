@@ -1,7 +1,7 @@
 # FrameFX Registers, Flags and Misc v1.0
 
 #### Address Registers - A0, A1, A2, A3, A4, A5, A6, A7
-#### Data Registers - D0, D1, D2, D3. D4, D5. D6, D7
+#### Data Registers - D0, D1, D2, D3, D4, D5, D6, D7
 #### Flags - N/A, N/A, N/A, Zero (Z), Negative (N), Carry (C), Overflow (V); Program Counter (PC)
 #### Address Space Layout
 * 0x0000000 - 0x07FFFFF:  Work RAM
